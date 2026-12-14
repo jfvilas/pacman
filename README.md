@@ -4,7 +4,7 @@ The classic Pac-Man arcade game, playable inside a [Kwirth](https://kwirthmagnif
 and Cookie-Man too — and a high-score table shared by everyone on the cluster. Click the game, pick one,
 and eat the dots before the ghosts eat you.
 
-![A game in play](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/pacman/docs/screenshots/game.png)
+![A game in play](https://raw.githubusercontent.com/jfvilas/pacman/master/docs/screenshots/game.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
 - Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/pacman`)
@@ -66,15 +66,15 @@ Its guide, `@jfvilas/kwirth-docs-pacman`, installs from the docs manager and mak
 
 The setup:
 
-![Setup](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/pacman/docs/screenshots/setup.png)
+![Setup](https://raw.githubusercontent.com/jfvilas/pacman/master/docs/screenshots/setup.png)
 
 The game's own menu:
 
-![Choose a game](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/pacman/docs/screenshots/menu.png)
+![Choose a game](https://raw.githubusercontent.com/jfvilas/pacman/master/docs/screenshots/menu.png)
 
 Full screen:
 
-![Full screen](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/pacman/docs/screenshots/fullscreen.png)
+![Full screen](https://raw.githubusercontent.com/jfvilas/pacman/master/docs/screenshots/fullscreen.png)
 
 ## Building
 
