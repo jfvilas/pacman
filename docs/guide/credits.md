@@ -3,8 +3,7 @@
 ## Pac-Man plugin
 
 An open source Kwirth plugin, published as `@jfvilas/kwirth-plugin-pacman` under the **GPL v3** (the
-license of the game it bundles). Source code at [github.com/jfvilas/kwirth](https://github.com/jfvilas/kwirth)
-(folder `plugins/pacman`).
+license of the game it bundles). Source code at [github.com/jfvilas/pacman](https://github.com/jfvilas/pacman).
 
 ## Game
 

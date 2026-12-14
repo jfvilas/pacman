@@ -57,7 +57,7 @@ try {
         'both are listed in the jfvilas marketplace, `https://raw.githubusercontent.com/jfvilas/kwirth/master/manifest.json`.',
         'Kwirth then opens it from the help buttons of the channel.',
         '',
-        'Source: https://github.com/jfvilas/kwirth (folder `plugins/pacman/docs/guide`).',
+        'Source: https://github.com/jfvilas/pacman (folder `docs/guide`).',
         ''
     ].join('\n'))
 

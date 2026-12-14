@@ -7,7 +7,7 @@ and eat the dots before the ghosts eat you.
 ![A game in play](https://raw.githubusercontent.com/jfvilas/pacman/master/docs/screenshots/game.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
-- Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/pacman`)
+- Plugin source: https://github.com/jfvilas/pacman
 - License: **GPL v3**. The game is a reimplementation by Shaun Williams, distributed under the GPL v3, and so
   is this plugin, which bundles it. See `NOTICE.md` and `LICENSE.upstream` (both shipped in the package).
 
